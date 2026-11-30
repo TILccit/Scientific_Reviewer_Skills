@@ -414,7 +414,7 @@ For TIL or adoptive cell therapy papers, check:
 
 ## Special handling for retrospective comparative cohorts
 
-For registry or chart-review cohorts that compare an exposed subgroup with unexposed patients (for example DAMMED studies), check:
+For registry or chart-review cohorts that compare an exposed subgroup with unexposed patients (for example national clinical-quality registry studies), check:
 
 - How the exposure was ascertained in the whole cohort, not only in the exposed group, and which conditions qualified
 - Selection into the treatment studied (patients with the exposure who received another treatment in the same period) and exclusions by exposure status, with a flow diagram
