@@ -1,0 +1,11 @@
+{
+  "name": "manuscript-review",
+  "version": "1.0.0",
+  "description": "Pre-submission review of oncology and immunotherapy manuscripts: one request runs a referee-style review, an unrealized-claims audit and a tracked-change register, and delivers the files.",
+  "keywords": [
+    "manuscript",
+    "peer review",
+    "oncology",
+    "immunotherapy"
+  ]
+}
